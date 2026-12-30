@@ -1,8 +1,8 @@
-# Raims Payments
+# Raims for WordPress
 
 Adicione botões de pagamento de valor fixo a páginas e posts do WordPress usando um bloco ou shortcode. O botão abre o checkout da Raims, onde o pagador informa o CPF ou CNPJ e paga com Pix ou boleto.
 
-[Baixar o ZIP de instalação](https://github.com/raimshq/raims-payments/releases/latest)
+[Baixar o ZIP de instalação](https://github.com/raimshq/raims-for-wordpress/releases/latest)
 
 Para lojas WooCommerce, instale [Raims para WooCommerce](https://github.com/raimshq/raims-for-woocommerce).
 
