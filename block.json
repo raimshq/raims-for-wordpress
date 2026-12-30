@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "raims-payments/pix",
+	"title": "Botão de pagamento da Raims",
+	"category": "widgets",
+	"icon": "money-alt",
+	"textdomain": "raims-payments",
+	"attributes": {
+		"buttonId": { "type": "integer", "default": 0 }
+	},
+	"supports": { "html": false },
+	"editorScript": "raims-payments-editor"
+}

@@ -1,0 +1,35 @@
+.raims-payments-settings {
+	max-width: 960px;
+}
+
+.raims-payments-actions,
+.raims-payments-settings .nav-tab-wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 8px;
+}
+
+.raims-payments-actions {
+	margin-block: 16px;
+}
+
+.raims-payments-settings .nav-tab {
+	float: none;
+	margin-inline-start: 0;
+}
+
+.raims-payments-settings-card {
+	margin-block-start: 16px;
+	padding: clamp(12px, 3vw, 24px);
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.raims-payments-settings-card > h2 {
+	margin-block-start: 0;
+}
+
+.raims-payments-settings-card :is(input, select) {
+	max-inline-size: 100%;
+}

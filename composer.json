@@ -1,0 +1,19 @@
+{
+    "name": "raims/raims-payments",
+    "description": "Botões de pagamento da Raims para WordPress",
+    "type": "wordpress-plugin",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": ">=8.2",
+        "raims/raims-php": "^3.1"
+    },
+    "autoload": {
+        "classmap": [
+            "includes/"
+        ]
+    },
+    "config": {
+        "allow-plugins": false,
+        "sort-packages": true
+    }
+}

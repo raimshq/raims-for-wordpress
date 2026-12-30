@@ -1,0 +1,68 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "efc0e5658ddcca707394197323d9afa5",
+    "packages": [
+        {
+            "name": "raims/raims-php",
+            "version": "v3.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/raimshq/raims-php.git",
+                "reference": "faba1e7eadedc567f69a38bf1544ba67883a846a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/raimshq/raims-php/zipball/faba1e7eadedc567f69a38bf1544ba67883a846a",
+                "reference": "faba1e7eadedc567f69a38bf1544ba67883a846a",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "ext-hash": "*",
+                "ext-json": "*",
+                "php": ">=8.2",
+                "php-64bit": ">=8.2"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Raims\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "PHP SDK for the Raims public API",
+            "homepage": "https://github.com/raimshq/raims-php",
+            "keywords": [
+                "payments",
+                "pix",
+                "raims",
+                "sdk"
+            ],
+            "support": {
+                "docs": "https://docs.raims.com/br/api",
+                "issues": "https://github.com/raimshq/raims-php/issues",
+                "source": "https://github.com/raimshq/raims-php/tree/v3.1.0"
+            },
+            "time": "2026-12-30T01:44:24+00:00",
+            "published-time": "2026-12-30T01:49:22+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=8.2"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
+}
