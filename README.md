@@ -1,8 +1,10 @@
 # Raims Payments
 
-Adicione um botão de pagamento a uma página ou post do WordPress. O botão abre o checkout da Raims, onde o pagador informa o CPF ou CNPJ e paga com Pix ou boleto.
+Adicione botões de pagamento de valor fixo a páginas e posts do WordPress usando um bloco ou shortcode. O botão abre o checkout da Raims, onde o pagador informa o CPF ou CNPJ e paga com Pix ou boleto.
 
-Para lojas WooCommerce, instale **Raims para WooCommerce**.
+[Baixar o ZIP de instalação](https://github.com/raimshq/raims-payments/releases/latest)
+
+Para lojas WooCommerce, instale [Raims para WooCommerce](https://github.com/raimshq/raims-for-woocommerce).
 
 ## Requisitos
 
@@ -12,7 +14,7 @@ Para lojas WooCommerce, instale **Raims para WooCommerce**.
 
 ## Instalação e uso
 
-1. Envie o ZIP de instalação em **Plugins → Adicionar plugin → Enviar plugin** e ative **Raims Pagamentos**.
+1. Baixe o arquivo `raims-payments-*.zip` na seção **Assets** da versão mais recente. No painel do WordPress, acesse **Plugins → Adicionar plugin → Enviar plugin**, envie o ZIP e ative **Raims Pagamentos**.
 2. Na lista de plugins, clique em **Configurações** abaixo de **Raims Pagamentos**. Na aba **Conta**, selecione **Sandbox**, informe a chave, salve e clique em **Testar conexão**.
 3. Na aba **Checkout**, selecione **Pix**, **Boleto** ou os dois. Por padrão, apenas Pix vem ativo.
 4. Em **Raims Pagamentos → Botões de pagamento**, crie um botão com o título da cobrança e o valor em reais. Publique o botão.
